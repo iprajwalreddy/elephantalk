@@ -3,8 +3,15 @@ import nextVitals from "eslint-config-next/core-web-vitals";
 
 const eslintConfig = defineConfig([
   ...nextVitals,
-  // Same ignores eslint-config-next uses by default.
-  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts"]),
+  globalIgnores([
+    // Same ignores eslint-config-next uses by default.
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+    // Claude Code keeps other checkouts of this repo here.
+    ".claude/**",
+  ]),
 ]);
 
 export default eslintConfig;
