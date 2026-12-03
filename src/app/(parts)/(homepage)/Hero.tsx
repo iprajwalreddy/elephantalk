@@ -4,9 +4,9 @@ import Link from "next/link";
 
 const Hero = () => {
   return (
-    <div className="bg-gradient-to-tl from-sky-100 to-[#2F67F3] h-screen">
-    <div className="m-20 p-24 grid grid-cols-2">
-      <div className="flex flex-col space-y-10">
+    <div className="bg-gradient-to-tl from-sky-100 to-[#2F67F3] mt-14 min-h-screen lg:mt-20">
+    <div className="px-6 py-12 grid grid-cols-1 gap-12 sm:px-12 lg:mx-10 lg:grid-cols-2 lg:gap-0 xl:mx-20 xl:p-24">
+      <div className="flex flex-col space-y-8 lg:space-y-10">
         <div>
           <Image
             src="/logo-naked.svg"
@@ -16,7 +16,7 @@ const Hero = () => {
             className=""
           />
         </div>
-        <div className="text-7xl text-white font-semibold">
+        <div className="text-5xl sm:text-6xl xl:text-7xl text-white font-semibold">
           <div>Welcome,</div>
           <div>We are</div>
           <div>elephantalk</div>
@@ -27,7 +27,7 @@ const Hero = () => {
         </div>
         <div className=""><Link href={"/"} className="bg-white p-3 rounded-lg">Sign up</Link></div>
       </div>
-      <div className="flex items-center justify-center">
+      <div className="mx-auto max-w-md flex items-center justify-center lg:mx-0 lg:max-w-none">
         <Image
           src={HeroImage}
           alt="People using Elephantalk"
